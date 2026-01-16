@@ -27,8 +27,8 @@ async def main():
     
     # --- SCENARIO 1: Keyword Search (Simulated) ---
     # Sparse weight 1.0, Dense weight 0.0
-    query_kw = "def"
-    print(f"\n\n{'='*50}\nSCENARIO 1: Keyword Search (Simulated)\nQuery: '{query_kw}' (looking for code definitions)\n{'='*50}")
+    query_kw = "framework"
+    print(f"\n\n{'='*50}\nSCENARIO 1: Keyword Search (Simulated)\nQuery: '{query_kw}' (looking for specific tech)\n{'='*50}")
     
     results_kw = await hybrid_search(
         vector_store, 
